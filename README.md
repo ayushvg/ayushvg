@@ -2,8 +2,6 @@
 
 I study Electronics and Communication Engineering with a specialization in Railway Engineering at Gati Shakti Vishwavidyalaya.
 
-During my time at Pune Metro, I saw how train detection, radio communication and interlocking come together in everyday operations. That experience shaped the questions I like working on. How does a receiver recover a noisy signal? How can a device tell whether a physical event has actually happened?
-
 ## Selected projects
 
 | Project | What you can explore |
