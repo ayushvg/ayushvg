@@ -1,6 +1,6 @@
 # Ayush Vaibhav Gond
 
-I’m a B.Tech student in Electronics and Communication Engineering at **Gati Shakti Vishwavidyalaya**, specializing in Railway Engineering. I work on wireless receivers, signal processing and embedded prototypes.
+I’m a B.Tech student in Electronics and Communication Engineering at **Gati Shakti Vishwavidyalaya**, specializing in Railway Engineering. 
 
 ## Selected projects
 
